@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technova Portfolio</title>
+  <link rel="stylesheet" href="static/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Technova</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Technova</h1>
+    <p>Web Developer | Graphic Designer | Tech Enthusiast</p>
+    <button class="btn" onclick="scrollToSection('contact')">Hire Me</button>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Technova, a passionate web developer and graphic designer dedicated to creating
+      visually appealing and functional digital experiences. I build clean websites,
+      design engaging visuals, and enjoy solving creative challenges.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>I design and build responsive, user-friendly websites tailored to client needs using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Graphic Design</h3>
+        <p>From logos to posters, I craft visually stunning designs that enhance your brand’s identity and communication.</p>
+      </div>
+      <div class="card">
+        <h3>Hosting & Support</h3>
+        <p>I offer website hosting and maintenance to ensure your online presence runs smoothly and efficiently 24/7.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Technova. All rights reserved.</p>
+  </footer>
+
+  <button id="scrollTopBtn" onclick="scrollToTop()">⬆</button>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+
+    function sendMessage(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert(`Thank you ${name}! Your message has been sent successfully.`);
+      e.target.reset();
+    }
+
+    // Scroll to top
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.onscroll = function () {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        scrollTopBtn.style.display = "block";
+      } else {
+        scrollTopBtn.style.display = "none";
+      }
+    };
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Dark mode
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+      const mode = document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
+      document.querySelector(".toggle-btn").textContent = mode;
+    }
+  </script>
+</body>
+</html>
