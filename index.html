@@ -8,7 +8,7 @@
 </head>
 <body>
   <header>
-    <div class="logo">Technova</div>
+    <div class="logo">Portfolio</div>
     <nav>
       <a href="#home">Home</a>
       <a href="#about">About</a>
@@ -19,19 +19,59 @@
   </header>
 
   <section id="home" class="hero">
-    <h1>Welcome to Technova</h1>
-    <p>Web Developer | Graphic Designer | Tech Enthusiast</p>
-    <button class="btn" onclick="scrollToSection('contact')">Hire Me</button>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Saitoti Busuna</h1>
+        <p>Full Stack Developer | Graphic Designer | Tech Enthusiast</p>
+        <button class="btn" onclick="scrollToSection('contact')">Hire Me</button>
+      </div>
+  
+      <div class="hero-image">
+        <img src="static/images/techsam.jpg" alt="Technova Profile Picture">
+      </div>
+    </div>
   </section>
+  
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I'm Technova, a passionate web developer and graphic designer dedicated to creating
-      visually appealing and functional digital experiences. I build clean websites,
-      design engaging visuals, and enjoy solving creative challenges.
-    </p>
+  <section class="about" id="about">
+    <div class="about-container">
+  
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+          I am <strong>Technova</strong>, a passionate Web Developer and Graphic Designer.  
+          I build modern, responsive websites and create professional graphics including
+          posters, banners, flyers, logos, cards, animations, and more.
+          I also offer government services such as KRA PIN registration, filing returns,
+          email recovery, good conduct applications, and other ICT services.
+        </p>
+  
+        <h3>My Skills</h3>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Python</span>
+          <span>Django</span>
+          <span>PHP</span>
+          <span>Graphic Design</span>
+          <span>Canva</span>
+        </div>
+  
+        <h3>Experience & Achievements</h3>
+        <ul class="experience">
+          <li>Developed 20+ professional websites</li>
+          <li>Delivered 100+ graphic design projects</li>
+          <li>Experienced in front-end & back-end development</li>
+          <li>Worked with clients across Kenya</li>
+        </ul>
+  
+        <a href="static/images/SAITOTI BUSUNA CV.pdf" class="btn">Download CV</a>
+      </div>
+    </div>
   </section>
+  
+  
 
   <section id="services">
     <h2>My Services</h2>
@@ -50,7 +90,7 @@
       </div>
     </div>
   </section>
-
+  <br><br>
   <section id="contact">
     <h2>Contact Me</h2>
     <form onsubmit="sendMessage(event)">
